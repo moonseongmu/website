@@ -1,0 +1,19 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "website",
+    "compatibility_date": "2026-12-08",
+    "observability": {
+        "enabled": true
+    },
+    "assets": {
+        "directory": ".",
+        "not_found_handling": "404-page"
+    },
+    "routes":[
+        {
+            "pattern": "moonseongmu.com",
+			"custom_domain": true
+        }
+    ]
+}
+
